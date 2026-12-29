@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import {FaBriefcase,FaChartLine,FaCalendarCheck,FaArrowRight,} from "react-icons/fa";
 export default function Home() {
@@ -121,5 +122,6 @@ export default function Home() {
         &copy; 2026 CareerTrack. Make your next move count.
       </footer>
     </main>
+
   );
 }
