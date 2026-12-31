@@ -56,5 +56,5 @@ export function getUserId(req: NextRequest): string | null {
 // Check whether a valid token belongs to an admin.
 export function isAdmin(token: string) {
   const payload = verifyToken(token);
-  return payload?.role === "admin";
+  return payload?.role == "admin";
 }

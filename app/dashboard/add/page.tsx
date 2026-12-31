@@ -17,7 +17,7 @@ export default function AddApplication() {
           href="/dashboard"
           className="text-sm font-semibold text-indigo-600"
         >
-          ← Back to dashboard
+          Back to dashboard
         </Link>
         <h1 className="mt-5 text-3xl font-bold">Add a job application</h1>
         <p className="mt-2 text-slate-500">

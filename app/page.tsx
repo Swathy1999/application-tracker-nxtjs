@@ -122,6 +122,5 @@ export default function Home() {
         &copy; 2026 CareerTrack. Make your next move count.
       </footer>
     </main>
-
   );
 }
